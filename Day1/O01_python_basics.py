@@ -4,7 +4,6 @@ What are the Data types in Python?
 Python has several built-in data types, including:
 - Numeric types: int, float, complex
 - Text type: str
-- Mapping type: dict
 - Boolean type: bool
 - Binary types: bytes, bytearray, memoryview
 '''
@@ -31,3 +30,10 @@ print("Type is : bool")
 bool1 = True
 bool2 = False
 print(bool1, bool2,sep="\t:\t")
+
+print("Binary datatype:".center(50, "-"))
+print("Type are : bytes, bytearray, memoryview")
+bin1 = b"Hello" # bytes literal
+bin2 = bytearray(b"World") # bytearray object
+bin3 = memoryview(bin2) # memoryview object ? : allows viewing and manipulating the bytearray without copying it
+print(bin1, bin2, bin3,sep="\t:\t")
