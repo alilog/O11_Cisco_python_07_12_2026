@@ -9,3 +9,10 @@ list
 
 Day 2
 list
+sets
+frozensets
+dictionary
+tuple
+comprehensions
+generators
+functions
