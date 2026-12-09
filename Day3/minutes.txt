@@ -18,4 +18,8 @@ generators
 functions
 
 Day 3
+Comprahension
+generators
+Decorators
+Cou-routine
 
