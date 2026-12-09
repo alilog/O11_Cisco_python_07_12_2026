@@ -1,0 +1,21 @@
+Day 1
+Python Intro
+String
+numbers
+operators
+Conditions and loops
+list
+
+
+Day 2
+list
+sets
+frozensets
+dictionary
+tuple
+comprehensions
+generators
+functions
+
+Day 3
+
