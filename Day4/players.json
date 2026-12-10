@@ -1,0 +1,18 @@
+{
+    "player1": {
+        "name": "Alice",
+        "score": 120
+    },
+    "player3": {
+        "name": "Charlie",
+        "score": 200
+    },
+    "player4": {
+        "name": "David",
+        "score": 180
+    },
+    "player5": {
+        "name": "Eve",
+        "score": 220
+    }
+}
