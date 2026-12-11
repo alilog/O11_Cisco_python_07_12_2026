@@ -1,0 +1,49 @@
+Day 1
+Python Intro
+String
+numbers
+operators
+Conditions and loops
+list
+
+
+Day 2
+list
+sets
+frozensets
+dictionary
+tuple
+comprehensions
+generators
+functions
+
+Day 3
+Comprahension
+generators
+Decorators
+Cou-routine
+Oops
+
+Day4
+Modules and Packages
+    dynamic import of modules
+    importlib module
+    alias for modules
+    __all__ in packages
+    __import__ function
+    importlib module
+    file handling
+    subprocess module
+    multiprocessing module
+    threading module
+    command line arguments
+    networking modules
+    regular expressions
+
+Day 5
+    Fast Api
+    Webscraping
+    numpy
+    pandas
+    Testing
+
